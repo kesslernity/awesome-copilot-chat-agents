@@ -23,6 +23,8 @@
 - [**Trade Compliance**](trade-compliance/): 5 agents
 - [**Writing and Communication**](writing-communication/): 8 agents
 
+Optional, paid: if you rewrite an instruction block for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=category_page&utm_campaign=chat_repo&utm_content=design_guide_category_index), $19, is twelve patterns for writing one. I am the author and the seller.
+
 ---
 
 **Free**
