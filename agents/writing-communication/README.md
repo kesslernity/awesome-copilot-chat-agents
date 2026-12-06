@@ -15,6 +15,8 @@
 - [**Meeting Minutes Writer**](meeting-minutes-writer.md): Paste raw meeting notes, a voice-to-text transcript, or rough bullet points and the agent formats them into clean, structured meeting minutes
 - [**Report Narrative Builder**](report-narrative-builder.md): Paste data tables, KPI summaries, bullet points of findings, or a collection of raw results and the agent converts them into narrative prose...
 
+Optional, paid: if you rewrite an instruction block for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=category_page&utm_campaign=chat_repo&utm_content=design_guide_category_writing_communication), $19, is twelve patterns for writing one. I am the author and the seller.
+
 ---
 
 **Free**

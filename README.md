@@ -123,6 +123,16 @@ These are **declarative agents** built in Microsoft Copilot Studio, the same bui
 
 No SharePoint connections, no Actions, no Graph connectors needed for any agent in this repo.
 
+### If the agent does not behave as expected
+
+Most failures here come from one of five things.
+
+1. **Paste the whole instruction block, and only the block.** Copy everything inside the code block under **Instructions** on the agent's page, not the page text around it. Every block here is under 8,000 characters, the limit the builder enforces, so a character limit error usually means extra text came with it.
+2. **Paste the content, not a link.** These agents work from pasted input only. They cannot open your Outlook, Teams messages or meeting transcripts. Export the text and paste it into the chat.
+3. **Turn on web search for the 🌐 agents.** Without it, the research-web agents cannot check current sources, so their answers can be out of date.
+4. **Start from a conversation starter.** The starters show the input each agent expects. If the input is too thin, the agents ask for more or mark the gap rather than invent. That is by design.
+5. **Check the billing path.** If people without a Microsoft 365 Copilot licence cannot use the agent, read the costs section above and ask your Microsoft 365 admin whether pay-as-you-go billing is set up for Copilot Chat agents.
+
 ---
 
 ## Agent Directory
