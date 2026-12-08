@@ -374,6 +374,7 @@ Same bar, a different runtime. Vendor-neutral is only worth saying if you have r
 
 **Deploying Copilot for a team?**
 - 🛒 Deployment kits, governance playbooks, and the honest "when not to use it" guides, built so you can deploy Copilot without a consultant: **[kesslernity.com/store](https://www.kesslernity.com/store?utm_source=github&utm_medium=readme&utm_campaign=chat_repo&utm_content=footer)**
+- Delivering Copilot work for clients? [Partner Practice](https://www.kesslernity.com/partners?utm_source=github&utm_medium=readme&utm_campaign=awesome-copilot-chat-agents&utm_content=footer) licenses the kits for paid client work.
 
 Independent and vendor-neutral. Not affiliated with Microsoft or Mistral AI.
 
