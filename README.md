@@ -31,6 +31,8 @@ You do not need the paid Microsoft 365 Copilot licence. Your company may need to
 
 **New to Copilot?** [Copilot on One Page](https://www.kesslernity.com/copilot-on-one-page?utm_source=github&utm_medium=readme&utm_campaign=chat_repo&utm_content=hero) is a free, printable page on how to ask Copilot for what you want.
 
+**Rolling Copilot out?** [The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=chat_repo&utm_content=first_screen_paid): field guides, a 90-day plan and governance templates. Use code KITORG26 for 15% off until 31 December 2026: $82.45.
+
 ---
 
 ## Pick an agent by what you need to do
