@@ -263,7 +263,7 @@ This repo is free and stays free. If it's useful, here's the rest of the toolkit
 - [awesome-mistral-vibe-agents](https://github.com/kesslernity/awesome-mistral-vibe-agents?utm_source=github&utm_medium=readme&utm_campaign=chat_repo&utm_content=mistral_lane): 17 agent profiles, each one checked against the loader
 - [awesome-mistral-vibe-prompts](https://github.com/kesslernity/awesome-mistral-vibe-prompts?utm_source=github&utm_medium=readme&utm_campaign=chat_repo&utm_content=mistral_lane): 49 prompts for Vibe Work, scheduled tasks and Chat
 
-Independent and vendor-neutral. Not affiliated with Microsoft or Mistral AI.
+Independent. Not affiliated with Microsoft or Mistral AI.
 
 ---
 
