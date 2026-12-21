@@ -235,6 +235,7 @@ This library and the other ten free Kesslernity libraries (1,298 Copilot and AWS
 - **Claude Code:** `claude mcp add --transport http kesslernity https://mcp.kesslernity.dev/mcp`
 - **Claude:** Customize > Connectors > Add custom connector, then paste the address.
 - **Copilot Studio:** in your agent, Tools > Add a tool > New tool > Model Context Protocol. Paste the address as the server URL and choose None for authentication.
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. ReMynd Teams gives teams weekly reports on replaceable busywork and workflows; stored on your computer by default.
 
 Then ask for a job in your own words, like "a prompt to catch up on email after a holiday". Questions about rolling Copilot out, governance or cost also bring up The M365 Copilot Deployment Kit ($97), a paid product.
 
