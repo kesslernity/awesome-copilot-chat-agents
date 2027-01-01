@@ -31,7 +31,7 @@ You do not need the paid Microsoft 365 Copilot licence. Your company may need to
 
 **New to Copilot?** [Copilot on One Page](https://www.kesslernity.com/copilot-on-one-page?utm_source=github&utm_medium=readme&utm_campaign=chat_repo&utm_content=hero) is a free, printable page on how to ask Copilot for what you want.
 
-**Rolling Copilot out?** [The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=chat_repo&utm_content=first_screen_paid): field guides, a 90-day plan and governance templates. Use code KITORG26 for 15% off until 31 December 2026: $82.45.
+**Rolling Copilot out?** [The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi?utm_source=github&utm_medium=readme&utm_campaign=chat_repo&utm_content=first_screen_paid): field guides, a 90-day plan and governance templates.
 
 ---
 
@@ -258,7 +258,7 @@ This repo is free and stays free. If it's useful, here's the rest of the toolkit
 
 **Rolling Copilot out for a team?**
 - [The M365 Copilot Deployment Kit](https://www.kesslernity.com/kit?utm_source=github&utm_medium=readme&utm_campaign=chat_repo&utm_content=kit_block) covers IT prerequisites, governance before you publish, a 90-day rollout roadmap, 29 field guides, and 10 agent templates with practitioner notes on when to build each and what breaks in week one. [See what is in the kit →](https://www.kesslernity.com/kit?utm_source=github&utm_medium=readme&utm_campaign=chat_repo&utm_content=kit_block) One purchase covers your organisation's internal use, with no headcount to count. Other legal entities, including parent, sister and subsidiary companies, need their own licence. Need a single invoice, or a bank transfer instead of a card? Email mathieu@kesslernity.com.
-- [The Copilot Rollout Bundle, $99](https://store.kesslernity.com/l/copilot-rollout-bundle/BUNDLEQ4?utm_source=github&utm_medium=readme&utm_campaign=chat_repo&utm_content=hero_next): The M365 Copilot Deployment Kit, The Real Cost of Copilot and The Honest M365 Copilot Kit together. Use code BUNDLEQ4 for 15% off until 31 December 2026. [Bundle page](https://store.kesslernity.com/l/copilot-rollout-bundle?utm_source=github&utm_medium=readme&utm_campaign=chat_repo&utm_content=rollout_bundle)
+- [The Copilot Rollout Bundle, $99](https://store.kesslernity.com/l/copilot-rollout-bundle?utm_source=github&utm_medium=readme&utm_campaign=chat_repo&utm_content=hero_next): The M365 Copilot Deployment Kit, The Real Cost of Copilot and The Honest M365 Copilot Kit together. [Bundle page](https://store.kesslernity.com/l/copilot-rollout-bundle?utm_source=github&utm_medium=readme&utm_campaign=chat_repo&utm_content=rollout_bundle)
 - 🛒 Deployment kits, governance playbooks, and the honest "when not to use it" guides, built so you can deploy Copilot without a consultant: **[kesslernity.com/store](https://www.kesslernity.com/store?utm_source=github&utm_medium=readme&utm_campaign=chat_repo&utm_content=footer)**
 - Delivering Copilot work for clients? [Partner Practice](https://www.kesslernity.com/partners?utm_source=github&utm_medium=readme&utm_campaign=awesome-copilot-chat-agents&utm_content=footer) licenses the kits for paid client work.
 
